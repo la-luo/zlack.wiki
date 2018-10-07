@@ -2,7 +2,7 @@ Welcome to the zlack wiki!
 
 # Zlack Design Documents
 [Zlack Live](http://slack.com)
-* MVP List
+* [MVP List](https://github.com/Rola1993/zlack/wiki/mvp-list)
 * Schema
 * Sample State
 * Backend routes
