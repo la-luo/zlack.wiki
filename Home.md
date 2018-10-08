@@ -4,6 +4,6 @@ Welcome to the zlack wiki!
 [Zlack Live](http://slack.com)
 * [MVP List](https://github.com/Rola1993/zlack/wiki/mvp-list)
 * [Schema](https://github.com/Rola1993/zlack/wiki/schema)
-* Sample State
+* [Sample State](https://github.com/Rola1993/zlack/wiki/sample-state)
 * Backend routes
 * Frontend routes
