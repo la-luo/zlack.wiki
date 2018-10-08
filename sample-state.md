@@ -89,6 +89,6 @@
       errors: {
         login: ["Incorrect username/password combination"],
       },
-      session: { currentUserId: 25 }
+      session: { currentUserId: 11 }
     }
  
