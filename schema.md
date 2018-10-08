@@ -76,7 +76,7 @@
 | column name    | Data type  | details                   |
 | -------------- |:----------:| -------------------------:|
 | id             | integer    | not null, primary key     |
-| workspace_id   | integer    | not null, indexed         |
+| conversation_id| integer    | not null, indexed         |
 | user_id        | integer    | not null, indexed         |
 | created_at     | datetime   | not null                  |
 | updated_at     | datetime   | not null                  |
