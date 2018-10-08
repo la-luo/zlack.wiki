@@ -22,7 +22,6 @@
             id: 11,
             username: "laluo2018",
             email: "rola.uiuc@gmail.com",
-            likedChirpIds: [1],
             imgUrl: "img/la.png",
             subscribedChannels: [4],
             subscribedConversations: [1,2,17]
