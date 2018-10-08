@@ -6,4 +6,4 @@ Welcome to the zlack wiki!
 * [Schema](https://github.com/Rola1993/zlack/wiki/schema)
 * [Sample State](https://github.com/Rola1993/zlack/wiki/sample-state)
 * [Backend Routes](https://github.com/Rola1993/zlack/wiki/backend-routes)
-* Frontend routes
+* [Frontend Routes](https://github.com/Rola1993/zlack/wiki/frontend-routes)
