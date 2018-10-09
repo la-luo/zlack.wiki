@@ -9,9 +9,10 @@ zlack, a slack clone
 * Users can't do live chat without logging in
 ### 3. Live Chat (10/12/2018, 2 days)
 * Logged in users can send and see messages in a chat room instantly without any page refresh
+* Messages can be created, updated, read, deleted
 * Adequate styling
 ### 4. Channels (10/14/2018, 2 days)
-* Logged in users can create channels, read channels, update channels, delete channels
+* Logged in users can create channels, fetch channels
 * Adequate styling
 ### 5. Direct Messages (10/16/2018, 1 day)
 * Logged in users can send and receive messages to another from the same workspace
