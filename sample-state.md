@@ -49,16 +49,14 @@
               name: "general",
               workspaceId: 1,
               purpose: "For workspace-wide communication and announcements. All members are in this channel.",
-              public: true,
-              subscriberIds: [11,25]
+              public: true
            },
            4: {
               id: 4,
               name: "Thanksgiving trip",
               workspaceId: 1,
               purpose: "For workspace-wide communication and announcements. All members are in this channel.",
-              public: true,
-              subscriberIds: [11,25]
+              public: true
            }
         }
         conversations: {
@@ -71,14 +69,12 @@
            2: {
               id: 2,
               name: "laluo2018",
-              workspaceId: 1,
-              subscriberIds: [11]
+              workspaceId: 1
            },
            3: {
               id: 3,
               name: "laluo2018, ray1818",
-              workspaceId: 1,
-              subscriberIds: [11,25]
+              workspaceId: 1
            }
         }
       },
