@@ -19,4 +19,4 @@ zlack, a slack clone
 ### 6. Workspace(Team) (10/17/2018, 1 day)
 * Users can create new workspace with default channels and direct messages
 * Adequate styling
-### 8. Production README (10/18/2018, 1 day)
+### 7. Production README (10/18/2018, 1 day)
