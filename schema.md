@@ -22,6 +22,7 @@
 | created_at     | datetime   | not null                  |
 | updated_at     | datetime   | not null                  |
 * chat_room_type references channels or direct conversations
+* chat_room_id references channels or direct conversations
 
 ## workspaces(teams)
 | column name    | Data type  | details                   |
