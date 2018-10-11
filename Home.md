@@ -1,7 +1,7 @@
 Welcome to the zlack wiki!
 
 # Zlack Design Documents
-[Zlack Live](http://slack.com)
+[Zlack Live](https://zlack-la.herokuapp.com/#/)
 * [MVP List](https://github.com/Rola1993/zlack/wiki/mvp-list)
 * [Schema](https://github.com/Rola1993/zlack/wiki/schema)
 * [Sample State](https://github.com/Rola1993/zlack/wiki/sample-state)
